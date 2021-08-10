@@ -1,13 +1,16 @@
-Minimal Viable Product Feature List
+# Minimal Viable Product Feature List
 
-## Create User, Guest Demo Login, Account 
+## Create User, Guest Demo Login
 1. **Users** can: 
     * sign up, sign in, and log out.
-    * Demo the site and experience the features.
+    * Demo the site.
+    * view their feed page.
 2. **Logged in Users** are:
-    * directed to their profile page.
+    * redirected to the feed page 
+    * able to logout from the navbar
 3. **Logged out Users** are: 
-    * directed to the home page.
+    * redirected to the feed page 
+    * able to login from the navbar
 
 ## Recipes[Required]
 1. **Logged in** and **Demo Users** can: 
@@ -15,22 +18,24 @@ Minimal Viable Product Feature List
     * View all `Recipes`.
     * Able to add, delete, edit photos.
 
+## Profile[Required]
+1. **Logged in** and **Demo Users** can: 
+    * view their profile and other user's profiles
+
 ## Likes[Required]
 1. **Logged in** and **Demo Users** can: 
     * Like/unlike a recipe.
     * Count for likes.
 
+## Feed[Required]
+1. **Logged in** and **Demo Users** can: 
+    * View recipes of people they follow and other users
+
+## BONUS: 
 
 ## Comments
 1. **Logged in** and **Demo Users** can: 
     * Make a comment, delete, edit
-
-## Feed
-1. **Logged in** and **Demo Users** can: 
-    * View
-
-
-## BONUS: 
 
 ## Search[VIP]
 1. **Logged in** and **Demo Users** can:  
