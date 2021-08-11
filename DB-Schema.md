@@ -11,21 +11,32 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
-- one to many `Recipes`
-- one to many `Reviews`
+- a 'User' has many `Recipes`
+- a 'User' has many `Comments`
 
 ## Recipes 🗒
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
+| img_url | string | NULL | |
 | name | string | NULL | |
-| userId | integer | NOT NULL | FK |
+| recipe_details_id | integer | NULL | FK |
+| user_id | integer | NOT NULL | FK |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
 - many to one `Users`
 - one to many `Reviews`
+
+## Recipe Details 🗒
+| column name | data type | details | key |
+| ----------- | --------- | ------- | --- |
+| id | integer | NOT NULL | PK |
+| name | string | NULL | |
+| user_id | integer | NOT NULL | FK |
+| created_at | timestamp | NOT NULL | |
+| updated_at | timestamp | NOT NULL | |
 
 ## Reviews ✅ 
 | column name | data type | details | key |
