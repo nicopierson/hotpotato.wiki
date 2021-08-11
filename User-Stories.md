@@ -8,9 +8,9 @@
 | 3. [Login](https://github.com/nicopierson/hotpotato/wiki/User-Stories#login-) |
 | 4. [Logout](https://github.com/nicopierson/hotpotato/wiki/User-Stories#logout) |
 | 5. [Profile](https://github.com/nicopierson/hotpotato/wiki/User-Stories#profile-) |
-| 6. [Recipes](https://github.com/nicopierson/hotpotato/wiki/User-Stories#recipes) |
+| 6. [Recipes](https://github.com/nicopierson/hotpotato/wiki/User-Stories#recipes-) |
 | 7. [Feed](https://github.com/nicopierson/hotpotato/wiki/User-Stories#feed) |
-| 8. [Likes](https://github.com/nicopierson/hotpotato/wiki/User-Stories#likes) |
+| 8. [Likes](https://github.com/nicopierson/hotpotato/wiki/User-Stories#likes-%EF%B8%8F) |
 | 9. [Comments](https://github.com/nicopierson/hotpotato/wiki/User-Stories#comments) |
 | 10. [Search](https://github.com/nicopierson/hotpotato/wiki/User-Stories#search-) |
 | 11. [Bonuses](https://github.com/nicopierson/hotpotato/wiki/User-Stories#bonuses-) |
@@ -165,10 +165,11 @@ As a **logged-in** user, I want to be able to add, edit, or delete a recipe.
 | **Then** | the `Recipe` will be edited dynamically |
 
 ## Feed
-All **users**, I want to be able to see the recipes of the people that I follow.
+As a **logged in users**, I want to be able to see the recipes of the people that I follow.
+As a **logged out users**, I want to be able to see the feed of recipes.
 
 ### Acceptance Criteria ✅
-#### Given that I'm logged in:
+#### Given that I'm at the feed page:
 ##### Success
 | Scenario: | All **Users** can see the feed |
 | --- | :--- |
@@ -176,50 +177,23 @@ All **users**, I want to be able to see the recipes of the people that I follow.
 | **Then** | I will see the `Feed` page |
 | **So That** | I will be able see tiles of <ul><li>`Recipes`</li><ul> |
 
-## Likes 💼 
+## Likes ❤️
 As a **logged-in** user, I want to be able to like recipes.
 
 ### Acceptance Criteria ✅ 
 #### Given that I'm a _logged-in_ user:
-* And I'm at the dashboard
+* And I'm at another user's recipe page
 ##### Success 1
-| Scenario: | User can add a task |
+| Scenario: | User can like a recipe |
 | --- | :--- |
-| **When** | I press the `Create a Task` |
-| **And** | I will see a form with the fields: <br><ul><li>title/name</li><li>note/text</li><li>optional due date</li></ul> |
-| **And** | I fill the required optional fields |
-| **And** | I click `Add this Task` button |
-| **Or** | I click out of the text field |
-| **Then** | The task will be added to the list dynamically |
+| **When** | I press the `Like` button |
+| **Then** | it will add to the recipe's `likes` count |
 
 ##### Success 2
-| Scenario: | User can delete a task |
+| Scenario: | User can unlike a recipe |
 | --- | :--- |
-| **When** | I press the `Delete` button on a `Task` |
-| **Then** | The `Task` will be deleted dynamically |
-
-##### Success 3
-| Scenario: | User can edit a task |
-| --- | :--- |
-| **When** | I press the `Edit` button on a `Task` |
-| **Then** | The task will become highlighted |
-| **And** | Change the text |
-| **And** | I press `Enter` or `Finish` |
-| **Or** | I click out of the text field |
-| **Then** | the `Task` will be edited dynamically |
-
-##### Success 4
-| Scenario: | User can select a task |
-| --- | :--- |
-| **When** | I select a `Task` |
-| **Then** | I will see the task's contents: <br><ul><li>title/name</li><li>note/text</li><li>optional due date</li><li>created day</li></ul> |
-
-##### Failure 1
-| Scenario: | User cannot add a blank task |
-| --- | :--- |
-| **When** | I have not filled all required fields |
-| **And** | I try to click `Add this Task` |
-| **Then** | I cannot because the button does not exist |
+| **When** | I press the `Unlike` button |
+| **Then** | it will subtract from the recipe's `likes` count |
 
 ## Bonuses 🏆 
 
@@ -234,6 +208,3 @@ As a **user**, I want to be able to search for other recipes.
 | **And** | I will be able to see <ul><li>`Recipes`</li><li>`Tags`</li><ul> |
 | **Then** | I will hit enter |
 | **And** | Be sent to another page with pertinent search results |
-
-### Questions❓ 
-### Acceptance Criteria ✅ 
