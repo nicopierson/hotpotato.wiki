@@ -105,7 +105,7 @@ As a **logged-in user**, I want to be able to end my session and log out of my a
 | **Then** | I will be logged out |
 | **And** | I will be redirected to the feed page |
 
-## Account 👤 
+## Profile 👤 
 As a **logged-in user**, I want to be able to interact and manipulate my account settings as well as my lists and tasks. 
 
 ### Acceptance Criteria ✅ 
@@ -194,6 +194,33 @@ As a **logged-in** user, I want to be able to like recipes.
 | --- | :--- |
 | **When** | I press the `Unlike` button |
 | **Then** | it will subtract from the recipe's `likes` count |
+
+## Comments
+As a **logged-in** user, I want to be able to add, edit, or delete a comment.
+
+### Acceptance Criteria ✅ 
+#### Given that I'm logged in:
+* And I'm on any recipe page
+
+##### Success 1
+| Scenario: | User can add a `Comment` |
+| --- | :--- |
+| **When** | I press the `Add a Comment` |
+| **Then** | I will see a form with the fields: <br><ul><li>comment</li></ul> |
+
+##### Success 2
+| Scenario: | User can delete a `Comment` |
+| --- | :--- |
+| **When** | I press the `Delete` button on a `Comment` |
+| **Then** | the `Comment` will be deleted dynamically |
+
+##### Success 3
+| Scenario: | User can edit a `Comment` |
+| --- | :--- |
+| **When** | I press the `Edit` button on a `Comment` |
+| **And** | Change the text |
+| **And** | I press `Enter` or `Finish` |
+| **Then** | the `Comment` will be edited dynamically |
 
 ## Bonuses 🏆 
 
