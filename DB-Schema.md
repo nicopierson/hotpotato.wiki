@@ -52,7 +52,7 @@
 - many to one `Users`
 - many to one `Recipes`
 
-## Follow Join
+## Follow Join 🤝
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
