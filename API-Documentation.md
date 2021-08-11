@@ -8,10 +8,11 @@ To make a REST API request you may combine a URL with an HTTP method `GET`, `POS
 
 | Resources |
 | -------- |
-| 1. [Lists](https://github.com/nicopierson/hotpotato/wiki/API-Documentation#lists) |
-| 2. [Tasks](https://github.com/nicopierson/hotpotato/wiki/API-Documentation#tasks) |
-| 3. [Tags](https://github.com/nicopierson/hotpotato/wiki/API-Documentation#tags) |
-| 4. [Users](https://github.com/nicopierson/hotpotato/wiki/API-Documentation#users) |
+| 1. [Recipes](https://github.com/nicopierson/hotpotato/wiki/API-Documentation#recipes) |
+| 2. [Likes](https://github.com/nicopierson/hotpotato/wiki/API-Documentation#likes) |
+| 3. [Comments](https://github.com/nicopierson/hotpotato/wiki/API-Documentation#comments) |
+| 4. [Tags](https://github.com/nicopierson/hotpotato/wiki/API-Documentation#tags) |
+| 5. [Users](https://github.com/nicopierson/hotpotato/wiki/API-Documentation#users) |
 
 ## Recipes
 A logged in user can `GET` any Recipes available in the database:
