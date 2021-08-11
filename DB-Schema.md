@@ -61,3 +61,16 @@
 
 ### SQLAlchemy Associations
 - many to many `Users`
+
+## Likes 👍 
+| column name | data type | details | key |
+| ----------- | --------- | ------- | --- |
+| id | integer | NOT NULL | PK |
+| user_id | integer | NOT NULL | FK |
+| recipe_id | integer | NOT NULL | FK |
+| created_at | timestamp | NOT NULL | |
+| updated_at | timestamp | NOT NULL | |
+
+### SQLAlchemy Associations
+- many to one `Users`
+- many to one `Recipes`
