@@ -221,8 +221,19 @@ As a **logged-in** user, I want to be able to like recipes.
 | **And** | I try to click `Add this Task` |
 | **Then** | I cannot because the button does not exist |
 
-
 ## Bonuses 🏆 
+
+## Search 🔍 
+As a **user**, I want to be able to search for other recipes. 
+
+### Acceptance Criteria ✅ 
+#### Given that I'm _logged-in_ and/or _logged-out_:
+| Scenario: | All Users can search for a recipe |
+| --- | :--- |
+| **When** | I click into the search bar |
+| **And** | I will be able to see <ul><li>`Recipes`</li><li>`Tags`</li><ul> |
+| **Then** | I will hit enter |
+| **And** | Be sent to another page with pertinent search results |
 
 ### Questions❓ 
 ### Acceptance Criteria ✅ 
