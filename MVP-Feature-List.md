@@ -23,6 +23,10 @@
 1. **Logged in** and **Demo Users** can: 
     * view their profile and other user's profiles
 
+### Follows
+1. **Logged in** and **Demo Users** can: 
+    * follow other user's profiles and get followed by other users
+
 ### Likes
 1. **Logged in** and **Demo Users** can: 
     * Like/unlike a recipe.
