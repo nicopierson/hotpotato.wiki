@@ -20,34 +20,44 @@
 | id | integer | NOT NULL | PK |
 | img_url | string | NULL | |
 | name | string | NULL | |
-| recipe_details_id | integer | NULL | FK |
 | user_id | integer | NOT NULL | FK |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
 - many to one `Users`
-- one to many `Reviews`
+- one to many `Comments`
 
 ## Recipe Details 🗒
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
-| name | string | NULL | |
-| user_id | integer | NOT NULL | FK |
+| ingredients | string | NULL | |
+| directions | string | NULL | |
+| recipe_id | integer | NULL | FK |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 
-## Reviews ✅ 
+## Comments ✅ 
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
-| reviews | text | NULL | |
-| userId | integer | NOT NULL | FK |
-| recipeId | integer | NOT NULL | FK |
+| comment | text | NULL | |
+| user_id | integer | NOT NULL | FK |
+| recipe_id | integer | NOT NULL | FK |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
 - many to one `Users`
 - many to one `Recipes`
+
+## Follow Join
+| column name | data type | details | key |
+| ----------- | --------- | ------- | --- |
+| id | integer | NOT NULL | PK |
+| user_id_follow_owner | integer | NOT NULL | FK | 
+| user_id_follower | integer | NOT NULL | FK | 
+
+### SQLAlchemy Associations
+- many to many `Users`
