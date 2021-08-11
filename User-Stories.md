@@ -8,7 +8,7 @@
 | 3. [Login](https://github.com/nicopierson/hotpotato/wiki/User-Stories#login-) |
 | 4. [Logout](https://github.com/nicopierson/hotpotato/wiki/User-Stories#logout) |
 | 5. [Profile](https://github.com/nicopierson/hotpotato/wiki/User-Stories#profile-) |
-| 6. [Follow](https://github.com/nicopierson/hotpotato/wiki/User-Stories#follow) |
+| 6. [Following](https://github.com/nicopierson/hotpotato/wiki/User-Stories#following) |
 | 7. [Recipes](https://github.com/nicopierson/hotpotato/wiki/User-Stories#recipes-) |
 | 8. [Feed](https://github.com/nicopierson/hotpotato/wiki/User-Stories#feed) |
 | 9. [Likes](https://github.com/nicopierson/hotpotato/wiki/User-Stories#likes-%EF%B8%8F) |
@@ -137,7 +137,7 @@ As a **logged-in user**, I want to be able to access my recipes and view my foll
 | **When** | I navigate to any page |
 | **Then** | I will be redirected `Login` or `Signup` page |
 
-## Follow
+## Following
 As a **logged-in user**, I want to be able to follow other users and have other users follow me. 
 
 ### Acceptance Criteria ✅ 
