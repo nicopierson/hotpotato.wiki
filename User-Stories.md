@@ -8,12 +8,12 @@
 | 3. [Login](https://github.com/nicopierson/hotpotato/wiki/User-Stories#login-) |
 | 4. [Logout](https://github.com/nicopierson/hotpotato/wiki/User-Stories#logout) |
 | 5. [Profile](https://github.com/nicopierson/hotpotato/wiki/User-Stories#profile-) |
-| 6. [Recipes](https://github.com/nicopierson/hotpotato/wiki/User-Stories#recipes-) |
-| 7. [Feed](https://github.com/nicopierson/hotpotato/wiki/User-Stories#feed) |
-| 8. [Likes](https://github.com/nicopierson/hotpotato/wiki/User-Stories#likes-%EF%B8%8F) |
-| 9. [Comments](https://github.com/nicopierson/hotpotato/wiki/User-Stories#comments) |
-| 10. [Search](https://github.com/nicopierson/hotpotato/wiki/User-Stories#search-) |
-| 11. [Bonuses](https://github.com/nicopierson/hotpotato/wiki/User-Stories#bonuses-) |
+| 6. [Follow](https://github.com/nicopierson/hotpotato/wiki/User-Stories#follow) |
+| 7. [Recipes](https://github.com/nicopierson/hotpotato/wiki/User-Stories#recipes-) |
+| 8. [Feed](https://github.com/nicopierson/hotpotato/wiki/User-Stories#feed) |
+| 9. [Likes](https://github.com/nicopierson/hotpotato/wiki/User-Stories#likes-%EF%B8%8F) |
+| 10. [Comments](https://github.com/nicopierson/hotpotato/wiki/User-Stories#comments) |
+| 11. [Search](https://github.com/nicopierson/hotpotato/wiki/User-Stories#search-) |
 
 ## Sign Up 🖌️ 
 
@@ -37,7 +37,7 @@ As an **unauthorized user**, I want to be able to create an account via a signup
 | **And** | I submit the form |
 | **Then** | an error message should appear _"email or username field is already in use"_ |
 ##### Failure 2
-| Scenario | User enters non-matching passwords|
+| Scenario | User enters non-matching passwords |
 | --- | :--- |
 | **When** | I fill out all form fields |
 | **And** | I enter a password doesn't match the confirm password |
@@ -106,7 +106,7 @@ As a **logged-in user**, I want to be able to end my session and log out of my a
 | **And** | I will be redirected to the feed page |
 
 ## Profile 👤 
-As a **logged-in user**, I want to be able to interact and manipulate my account settings as well as my lists and tasks. 
+As a **logged-in user**, I want to be able to access my recipes and view my followers. 
 
 ### Acceptance Criteria ✅ 
 #### Given that I'm logged in:
@@ -135,7 +135,26 @@ As a **logged-in user**, I want to be able to interact and manipulate my account
 | Scenario: | Logged out User can't add, edit, or delete a `Recipe` or `Comment` |
 | --- | :--- |
 | **When** | I navigate to any page |
-| **Then** | I will be redirected `Login` or `Signup` page|
+| **Then** | I will be redirected `Login` or `Signup` page |
+
+## Follow
+As a **logged-in user**, I want to be able to follow other users and have other users follow me. 
+
+### Acceptance Criteria ✅ 
+#### Given that I'm logged in:
+##### Success 1
+| Scenario: | User can follow other users |
+| --- | :--- |
+| **When** | a user follows me | 
+| **Then** | I receive a notification |
+| **So That** | I know that I have a new follower |
+
+##### Success 2
+| Scenario: | User can follow other users |
+| --- | :--- |
+| **When** | I follow a user | 
+| **Then** | the follow button will noticeably change |
+| **So That** | I know I am following this user |
 
 ## Recipes 📝 
 As a **logged-in** user, I want to be able to add, edit, or delete a recipe.
