@@ -110,26 +110,29 @@ As a **logged-in user**, I want to be able to interact and manipulate my account
 
 ### Acceptance Criteria ✅ 
 #### Given that I'm logged in:
-##### Success
+##### Success 1
 | Scenario: | Logged in User will have full CRUD access to recipes and comments. |
 | --- | :--- |
-| **When** | I click `Add Recipe` | 
-| **Or** | I click `Edit Recipe` | 
-| **Or** | I click `Delete Recipe` | 
-| **Then** | I will see a form to add a `Recipe` |
-| **Or** | I will see a form to edit a `Recipe` |
-| **Or** | I will see a confirmation message to delete a `Recipe` |
-| **So That** | I can add, edit, delete my own `Recipes` |
+| **When** | I navigate to any page | 
+| **Then** | I will be able to see a create `Recipe` or `Comment` button |
+| **So That** | I can add my own `Recipe` or `Comment` |
+
+##### Success 2
+| Scenario: | Logged in User will have full CRUD access to recipes and comments. |
+| --- | :--- |
+| **When** | I navigate to a recipe | 
+| **Then** | I will be able to see an edit and delete `Recipe` or `Comment` button |
+| **So That** | I can edit and delete my own `Recipes` or `Comment` |
 
 ##### Failure
-| Scenario: | User can't add, edit, or delete `List` or `Task` that are not owned |
+| Scenario: | User can't edit, or delete `Recipe` or `Comment` that are not owned |
 | --- | :--- |
-| **When** | I navigate to another `Recipe` that I do not own |
-| **Then** | I will not see any of the buttons: <ul><li>Add</li><li>Edit</li><li>Delete</li></ul> |
+| **When** | I navigate to another `Recipe` or `Comment` that I do not own |
+| **Then** | I will not see any of the buttons: <ul><li>Edit</li><li>Delete</li></ul> |
 
 #### Given that I'm logged out:
 ##### Success
-| Scenario: | Logged out User can't add, edit, or delete `List` or `Task` |
+| Scenario: | Logged out User can't add, edit, or delete a `Recipe` or `Comment` |
 | --- | :--- |
 | **When** | I navigate to any page |
 | **Then** | I will be redirected `Login` or `Signup` page|
@@ -139,7 +142,7 @@ As a **logged-in** user, I want to be able to add, edit, or delete a recipe.
 
 ### Acceptance Criteria ✅ 
 #### Given that I'm logged in:
-* And I'm at the dashboard
+* And I'm on any page
 
 ##### Success 1
 | Scenario: | User can add a `Recipe` |
@@ -161,29 +164,17 @@ As a **logged-in** user, I want to be able to add, edit, or delete a recipe.
 | **And** | I press `Enter` or `Finish` |
 | **Then** | the `Recipe` will be edited dynamically |
 
-## Feed 📔 
-As a **logged-in user**, I want to be able to see the recipes of the people that I follow.
+## Feed
+All **users**, I want to be able to see the recipes of the people that I follow.
 
-### Acceptance Criteria ✅ 
+### Acceptance Criteria ✅
 #### Given that I'm logged in:
 ##### Success
-| Scenario: | Logged in User can see the feed |
+| Scenario: | All **Users** can see the feed |
 | --- | :--- |
-| **When** | I login in |
+| **When** | I first navigate to the home page |
 | **Then** | I will see the `Feed` page |
-| **And** | I will see the <ul><li> `Recipes`</li><ul> |
-
-## Search 🔍 
-As a **user**, I want to be able to search for other lists so I cannot be a boring square. 
-
-### Acceptance Criteria ✅ 
-#### Given that I'm a _logged-in_ and/or _logged-out_ user:
-| Scenario: | Logged in User can search |
-| --- | :--- |
-| **When** | I click into the search bar |
-| **And** | I will be able to see <ul><li>`Recipes`</li><li>`Tags`</li><li>with keywords</li><ul> |
-| **Then** | I will hit enter |
-| **And** | Be sent to another page with pertinent search results |
+| **So That** | I will be able see tiles of <ul><li>`Recipes`</li><ul> |
 
 ## Likes 💼 
 As a **logged-in** user, I want to be able to like recipes.
@@ -232,5 +223,6 @@ As a **logged-in** user, I want to be able to like recipes.
 
 
 ## Bonuses 🏆 
+
 ### Questions❓ 
 ### Acceptance Criteria ✅ 
