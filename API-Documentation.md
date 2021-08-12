@@ -76,6 +76,18 @@ A logged in user can `POST`, `PUT`, or `DELETE` only follower owned by the same 
 | `/api/follows/users/:id` | `POST` | follow a user |
 | `/api/follows/:id` | `DELETE` | delete the follow based on the id |
 
+## User
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/users` | `GET` | request all profile collections |
+| `/api/users/:id` | `GET` | request a specific profile|
+
+A logged in user can `POST`, `PUT`, or `DELETE` only follower owned by the same user:
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/users/:id/bio` | `PUT` | change user bio |
+
+
 # Reference for later
 ## Tags
 A logged in user can `GET` any tags available in the database:
@@ -94,8 +106,4 @@ A logged in user can `POST`, `PUT`, or `DELETE` only tags owned by the same user
 | `/api/tags/:id` | `PUT` | edit the tag by the id |
 | `/api/tags/:id` | `DELETE` | delete the tag by the id |
 
-## Users
-| Path | HTTP Verb | Description |
-| ---- | --------- | ----------- |
-| `/api/users` | `GET` | request all user collections |
-| `/api/users/:id` | `GET` | request a specific user |
+
