@@ -33,9 +33,10 @@ A logged in user can `POST`, `PUT`, or `DELETE` only Recipes owned by the same u
 A logged in user can `GET` any Comments available in the database:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
-| `/api/likes` | `GET` | request all likes |
-| `/api/recipes/:id/likes` | `GET` | request all likes in a recipe |
-| `/api/users/:id/likes` | `GET` | request all like collections owned by a specific user|
+| `/api/likes/:id/` | `GET` | request a single like using a like id |
+| `/api/likes/recipes/:id/` | `GET` | request all likes from a single recipe based on id |
+| `/api/likes/users/:id/` | `GET` | request all like collections owned by a specific user|
+
 
 A logged in user can `POST`, `PUT`, or `DELETE` only Comments owned by the same user:
 | Path | HTTP Verb | Description |
