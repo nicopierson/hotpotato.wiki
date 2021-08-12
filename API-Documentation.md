@@ -38,10 +38,10 @@ A logged in user can `GET` any likes available in the database:
 | `/api/likes/users/:id/` | `GET` | request all like collections owned by a specific user|
 
 
-A logged in user can `POST`, `PUT`, or `DELETE` only Comments owned by the same user:
+A logged in user can `POST`, `PUT`, or `DELETE` only likes owned by the same user:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
-| `/api/likes/:id/likes` | `POST` | like a recipe |
+| `/api/likes/recipes/:id` | `POST` | like a recipe |
 | `/api/likes/:id` | `DELETE` | delete the like with the id |
 
 ## Routes for future reference
@@ -51,41 +51,51 @@ A logged in user can `GET` any Comments available in the database:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/comments` | `GET` | request all comments |
-| `/api/recipes/:id/comments` | `GET` | request all comments in a recipe |
-| `/api/users/:id/comments` | `GET` | request all comment collections owned by a specific user|
+| `/api/comments/recipes/:id` | `GET` | request all comments in a recipe |
+| `/api/comments/users/:id` | `GET` | request all comment collections owned by a specific user|
+| `/api/comments/:id` | `GET` | request comment based on comment id |
 
 A logged in user can `POST`, `PUT`, or `DELETE` only Comments owned by the same user:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
-| `/api/comments/:id/reviews` | `POST` | create a new comment belonging to a recipe |
+| `/api/comments/recipes/:id` | `POST` | create a new comment belonging to a recipe |
 | `/api/comments/:id` | `PUT` | edit the comment by the id |
 | `/api/comments/:id` | `DELETE` | delete the comment with the id |
 
+## Follows
+A logged in user can `GET` a list of their followers:
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/follows/:id/` | `GET` | request a single follower using follow id |
+| `/api/follows/recipes/:id/` | `GET` | request all follows from a single recipe based on id |
+| `/api/follows/users/:id/` | `GET` | request all follows collections owned by a specific user|
+
+A logged in user can `POST`, `PUT`, or `DELETE` only follower owned by the same user:
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/follows/users/:id` | `POST` | follow a user |
+| `/api/follows/:id` | `DELETE` | delete the follow based on the id |
+
+# Reference for later
 ## Tags
-A logged in user can `GET` any Lists available in the database:
+A logged in user can `GET` any tags available in the database:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/tags` | `GET` | request all tag collections |
-| `/api/recipes/:id/tags` | `GET` | request all tags in a recipe |
-| `/api/users/:id/tags` | `GET` | request all tag collections labeled by a specific user|
-| `/api/tags/:id/recipes` | `GET` | request all lists by a tag id |
+| `/api/tags/recipes/:id` | `GET` | request all tags in a recipe |
+| `/api/tags/users/:id` | `GET` | request all tag collections labeled by a specific user|
+| `/api/tags/:id/recipes` | `GET` | request all recipes by a tag id |
 
-A logged in user can `POST`, `PUT`, or `DELETE` only Lists owned by the same user:
+A logged in user can `POST`, `PUT`, or `DELETE` only tags owned by the same user:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/tags` | `POST` | create a new tag |
-| `/api/recipes/:id/tags` | `POST` | create a new tag belonging to a recipe |
+| `/api/tags/recipes/:id` | `POST` | create a new tag belonging to a recipe |
 | `/api/tags/:id` | `PUT` | edit the tag by the id |
 | `/api/tags/:id` | `DELETE` | delete the tag by the id |
 
-
-# Reference for later
-
 ## Users
-A logged in user can `GET` any Lists available in the database:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/users` | `GET` | request all user collections |
 | `/api/users/:id` | `GET` | request a specific user |
-
-A logged in user cannot `POST`, `PUT`, or `DELETE`.
