@@ -19,7 +19,7 @@ A logged in user can `GET` any Recipes available in the database:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/recipes` | `GET` | request all recipe collections |
-| `/api/users/:id/recipes` | `GET` | request all recipe collections owned by a specific user|
+| `/api/recipes/users/:id` | `GET` | request all recipe collections owned by a specific user|
 | `/api/recipes/:id` | `GET` | request a single recipe by the id number |
 
 A logged in user can `POST`, `PUT`, or `DELETE` only Recipes owned by the same user:
@@ -30,7 +30,7 @@ A logged in user can `POST`, `PUT`, or `DELETE` only Recipes owned by the same u
 | `/api/recipes/:id` | `DELETE` | delete the recipe with the id |
 
 ## Likes
-A logged in user can `GET` any Comments available in the database:
+A logged in user can `GET` any likes available in the database:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/likes/:id/` | `GET` | request a single like using a like id |
