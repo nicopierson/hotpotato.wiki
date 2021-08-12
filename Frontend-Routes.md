@@ -40,7 +40,7 @@ This page displays a log-in modal.
 This page will display the logged-in user's account page. 
 
 *  `GET /recipe/:id`
-*  `POST / recipe /
+*  `POST / recipe /`
 
 ## `/profile`
 
