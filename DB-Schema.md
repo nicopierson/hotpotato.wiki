@@ -41,7 +41,7 @@
 ### SQLAlchemy Associations
 - a 'recipe_id' belongs to `Recipes`
 
-## Recipe Photos 🗒
+## Recipe Photos 📷 
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
