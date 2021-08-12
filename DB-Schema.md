@@ -38,6 +38,22 @@
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 
+### SQLAlchemy Associations
+- a 'recipe_id' belongs to `Recipes`
+
+## Recipe Photos 🗒
+| column name | data type | details | key |
+| ----------- | --------- | ------- | --- |
+| id | integer | NOT NULL | PK |
+| video_url| string | NULL | 
+| img_url | string | NULL | 
+| recipe_id | integer | NULL | FK |
+| created_at | timestamp | NOT NULL | |
+| updated_at | timestamp | NOT NULL | |
+
+### SQLAlchemy Associations
+- a 'recipe_id' belongs to `Recipes`
+
 ## Comments ✅ 
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
