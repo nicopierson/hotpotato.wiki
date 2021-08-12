@@ -2,9 +2,10 @@
 
 ## `/hotpotato` and `/`
 
-### Splash Page
+### Root Page / Feed Page
 
-This page shows our logo, description, and developer names. Along with a `sign-up/login`
+For users that are not logged in, this page shows initial root page for all global recipes recommended feed. Along with a `sign-up/login` in the navbar
+For logged in users, This page shows their homepage feed. Along with a `create creation button` and `logout`  in the navbar
 
 ## `/register`
 
@@ -26,19 +27,25 @@ This page displays the dashboard of a guest user for the app.
 
 ## `/login`
 
-### Log in page
+### Log in Modal
 
-This page displays a log-in form.
-
-*  `GET /login`
+This page displays a log-in modal.
 
 *  `POST /login`
 
+## `/recipes`
 
-## `/account`
-
-### Logged in user account page
+### all users can view recipes and Logged in users can create recipes
 
 This page will display the logged-in user's account page. 
 
-*  `GET /account`
+*  `GET /recipe/:id`
+*  `POST / recipe /
+
+## `/profile`
+
+### Logged in user profile page
+
+This page will display the logged-in user's account page. 
+
+*  `GET /profile/:id`
