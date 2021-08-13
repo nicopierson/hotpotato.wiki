@@ -33,14 +33,28 @@
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
-| ingredients | string | NULL | |
-| directions | string | NULL | |
-| recipe_id | integer | NULL | FK |
+| ingredients | string | NOT NULL | |
+| measurements | string | NOT NULL | |
+| recipe_id | integer | NOT NULL | FK |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
 - `Recipe_details` belongs to `Recipes`
+
+## Recipe_directions 🗒
+| column name | data type | details | key |
+| ----------- | --------- | ------- | --- |
+| id | integer | NOT NULL | PK |
+| step | integer | NOT NULL | |
+| directions | string | NOT NULL | |
+| recipe_id | integer | NOT NULL | FK |
+| created_at | timestamp | NOT NULL | |
+| updated_at | timestamp | NOT NULL | |
+
+### SQLAlchemy Associations
+- `Recipe_details` belongs to `Recipes`
+
 
 ## Recipe_photos 📷 
 | column name | data type | details | key |
