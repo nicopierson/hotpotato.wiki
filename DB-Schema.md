@@ -29,7 +29,7 @@
 - `Recipes` belongs to `Users`
 - `Recipes` has many `Comments`
 
-## Recipe_details 🗒
+## Recipe_ingredients 🗒
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
@@ -46,7 +46,7 @@
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
-| step | integer | NOT NULL | |
+| steps | integer | NOT NULL | |
 | directions | string | NOT NULL | |
 | recipe_id | integer | NOT NULL | FK |
 | created_at | timestamp | NOT NULL | |
