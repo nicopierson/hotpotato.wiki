@@ -6,7 +6,7 @@
 | id | integer | NOT NULL | PK |
 | username | string | NOT NULL | |
 | email | string | NOT NULL, UNIQUE | |
-| hashedPassword | string | NOT NULL | |
+| hashed_password | string | NOT NULL | |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 
@@ -25,8 +25,8 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
-- many to one `Users`
-- one to many `Comments`
+- `Recipes` belongs to `Users`
+- `Recipes` has many `Comments`
 
 ## Recipe Details 🗒
 | column name | data type | details | key |
@@ -65,8 +65,8 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
-- many to one `Users`
-- many to one `Recipes`
+- `Comments` belongs to `Users`
+- `Comments` belongs to `Recipes`
 
 ## Follow Join 🤝
 | column name | data type | details | key |
@@ -76,7 +76,7 @@
 | user_id_follower | integer | NOT NULL | FK | 
 
 ### SQLAlchemy Associations
-- many to many `Users`
+- a `user_id_follow_owner` has and belongs to many `user_id_follower`
 
 ## Likes 👍 
 | column name | data type | details | key |
@@ -88,5 +88,5 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
-- many to one `Users`
-- many to one `Recipes`
+- `Likes` belongs to `Users`
+- `Likes` belongs to `Recipes`
