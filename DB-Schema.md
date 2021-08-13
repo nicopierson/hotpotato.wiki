@@ -40,7 +40,7 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
-- `Recipe_details` belongs to `Recipes`
+- `Recipe_ingredients` belongs to `Recipes`
 
 ## Recipe_directions 🗒
 | column name | data type | details | key |
@@ -53,7 +53,7 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
-- `Recipe_details` belongs to `Recipes`
+- `Recipe_directions` belongs to `Recipes`
 
 
 ## Recipe_photos 📷 
@@ -67,7 +67,7 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
-- `Recipe_details` belongs to `Recipes`
+- `Recipe_photos` belongs to `Recipes`
 
 ## Comments ✅ 
 | column name | data type | details | key |
