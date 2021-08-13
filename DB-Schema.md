@@ -29,7 +29,7 @@
 - `Recipes` belongs to `Users`
 - `Recipes` has many `Comments`
 
-## Recipe Details 🗒
+## Recipe_details 🗒
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
@@ -40,9 +40,9 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
-- a `recipe_id` belongs to `Recipes`
+- `Recipe_details` belongs to `Recipes`
 
-## Recipe Photos 📷 
+## Recipe_photos 📷 
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
@@ -53,7 +53,7 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
-- a `recipe_id` belongs to `Recipes`
+- `Recipe_details` belongs to `Recipes`
 
 ## Comments ✅ 
 | column name | data type | details | key |
@@ -69,7 +69,7 @@
 - `Comments` belongs to `Users`
 - `Comments` belongs to `Recipes`
 
-## Follow Join 🤝
+## Follows 🤝
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
@@ -77,7 +77,7 @@
 | user_id_follower | integer | NOT NULL | FK | 
 
 ### SQLAlchemy Associations
-- a `user_id_follow_owner` has and belongs to many `user_id_follower`
+- `Users` has and belongs to many `Users`
 
 ## Likes 👍 
 | column name | data type | details | key |
