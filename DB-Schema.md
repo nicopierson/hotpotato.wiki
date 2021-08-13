@@ -11,8 +11,9 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
-- a 'User' has many `Recipes`
-- a 'User' has many `Comments`
+- a `User` has many `Recipes`
+- a `User` has many `Comments`
+- a `User` has many `Likes`
 
 ## Recipes 🗒
 | column name | data type | details | key |
@@ -39,7 +40,7 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
-- a 'recipe_id' belongs to `Recipes`
+- a `recipe_id` belongs to `Recipes`
 
 ## Recipe Photos 📷 
 | column name | data type | details | key |
@@ -52,7 +53,7 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### SQLAlchemy Associations
-- a 'recipe_id' belongs to `Recipes`
+- a `recipe_id` belongs to `Recipes`
 
 ## Comments ✅ 
 | column name | data type | details | key |
