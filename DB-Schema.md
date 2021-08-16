@@ -33,7 +33,7 @@
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
-| ingredients | string | NOT NULL | |
+| ingredient | string | NOT NULL | |
 | measurements | string | NOT NULL | |
 | recipe_id | integer | NOT NULL | FK |
 | created_at | timestamp | NOT NULL | |
