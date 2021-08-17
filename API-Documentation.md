@@ -67,14 +67,13 @@ A logged in user can `GET` a list of their followers:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/follows/:id/` | `GET` | request a single follower using follow id |
-| `/api/follows/recipes/:id/` | `GET` | request all follows from a single recipe based on id |
 | `/api/follows/users/:id/` | `GET` | request all follows collections owned by a specific user|
 
 A logged in user can `POST`, `PUT`, or `DELETE` only follower owned by the same user:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/follows/users/:id` | `POST` | follow a user |
-| `/api/follows/:id` | `DELETE` | delete the follow based on the id |
+| `/api/follows/:id` | `DELETE` | remove the follow based on the id |
 
 ## User
 | Path | HTTP Verb | Description |
