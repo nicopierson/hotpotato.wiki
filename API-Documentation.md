@@ -42,7 +42,7 @@ A logged in user can `POST`, `PUT`, or `DELETE` only likes owned by the same use
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/likes/recipes/:id` | `POST` | like a recipe |
-| `/api/likes/recipes/:id` | `DELETE` | delete the like with the id |
+| `/api/likes/:id` | `DELETE` | delete the like with the id |
 
 ## Routes for future reference
 
