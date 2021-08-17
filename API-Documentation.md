@@ -42,7 +42,7 @@ A logged in user can `POST`, `PUT`, or `DELETE` only likes owned by the same use
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/likes/recipes/:id` | `POST` | like a recipe |
-| `/api/likes/:id` | `DELETE` | delete the like with the id |
+| `/api/likes/recipes/:id` | `DELETE` | delete the like with the id |
 
 ## Routes for future reference
 
@@ -73,7 +73,7 @@ A logged in user can `POST`, `PUT`, or `DELETE` only follower owned by the same 
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/follows/users/:id` | `POST` | follow a user |
-| `/api/follows/:id` | `DELETE` | remove the follow based on the id |
+| `/api/follows/users/:id` | `DELETE` | remove the follow based on the user/follow owner id |
 
 ## User
 | Path | HTTP Verb | Description |
