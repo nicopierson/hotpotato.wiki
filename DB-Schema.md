@@ -34,7 +34,7 @@
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
 | ingredient | string | NOT NULL | |
-| measurements | string | NOT NULL | |
+| measurement | string | NOT NULL | |
 | recipe_id | integer | NOT NULL | FK |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
